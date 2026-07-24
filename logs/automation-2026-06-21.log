@@ -1,0 +1,49 @@
+19:39:42.826 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:39:42.991 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:39:43.020 [main] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:39:44.054 [main] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:39:44.054 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:40:58.520 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:40:58.521 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:40:58.652 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:40:58.652 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:40:59.157 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:40:59.305 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:41:00.749 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:41:01.061 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:41:01.724 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:41:01.787 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:41:01.822 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:41:01.872 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:41:02.848 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:41:02.852 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:41:03.119 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:41:03.120 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:41:04.181 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:41:04.182 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:41:04.418 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:41:05.161 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:41:05.319 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:41:05.345 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:41:06.082 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:41:06.082 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:55:58.514 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:55:58.540 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:55:58.780 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:55:59.392 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:55:59.793 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:55:59.815 [main] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:56:00.336 [main] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:56:00.343 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+10:01:26.448 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Starting  ******
+10:01:26.452 [main] INFO  testCases.TC002_LoginTest - *****  Home Page elements clicked   ******
+10:01:27.121 [main] INFO  testCases.TC002_LoginTest - *****  Login Page details entered   ******
+10:06:57.495 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Starting  ******
+10:06:57.497 [main] INFO  testCases.TC002_LoginTest - *****  Home Page elements clicked   ******
+10:06:58.190 [main] INFO  testCases.TC002_LoginTest - *****  Login Page details entered   ******
+10:10:06.829 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Starting  ******
+10:10:06.831 [main] INFO  testCases.TC002_LoginTest - *****  Home Page elements clicked   ******
+10:10:07.414 [main] INFO  testCases.TC002_LoginTest - *****  Login Page details entered   ******
+10:11:21.848 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Starting  ******
+10:11:21.850 [main] INFO  testCases.TC002_LoginTest - *****  Home Page elements clicked   ******
+10:11:22.323 [main] INFO  testCases.TC002_LoginTest - *****  Login Page details entered   ******

@@ -1,0 +1,51 @@
+19:24:31.324 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filled
+19:24:32.729 [main] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:24:32.729 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:24:39.956 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:24:39.956 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:24:40.095 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:24:40.512 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filled
+19:27:21.882 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:27:21.915 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:27:22.136 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:27:22.611 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filled
+19:28:45.863 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:28:45.893 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:28:46.071 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:28:46.663 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filled
+19:28:47.989 [main] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:28:47.992 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:29:35.196 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:29:35.228 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:29:35.361 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:29:35.789 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filled
+19:34:51.258 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:34:51.279 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:34:51.475 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:34:52.012 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:34:52.243 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:37:32.713 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:37:32.770 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:37:33.036 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:37:33.795 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:37:34.028 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:37:34.067 [main] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:39:30.733 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:39:30.767 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:39:30.930 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:39:31.431 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:39:31.836 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:39:31.871 [main] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:39:32.472 [main] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:39:32.475 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:39:34.851 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:39:34.851 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:39:35.041 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+19:39:35.602 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+19:39:36.046 [main] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+19:39:36.074 [main] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+19:39:36.593 [main] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+19:39:36.593 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+19:39:42.017 [main] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+19:39:42.017 [main] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+19:39:42.381 [main] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked

@@ -1,0 +1,56 @@
+21:55:52.682 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\saikr\Downloads\Automation\OpencartV121\master.xml"
+21:55:52.987 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\saikr\Downloads\Automation\OpencartV121\master.xml
+
+21:55:57.843 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Starting  ******
+21:55:57.843 [main] INFO  testCases.TC002_LoginTest - *****  Home Page elements clicked   ******
+21:55:59.126 [main] INFO  testCases.TC002_LoginTest - *****  Login Page details entering   ******
+21:55:59.322 [main] INFO  testCases.TC002_LoginTest - *****  email details entered   ******
+21:55:59.465 [main] INFO  testCases.TC002_LoginTest - *****  password details entered  ******
+21:55:59.597 [main] INFO  testCases.TC002_LoginTest - *****  MyAccount Page Started   ******
+21:57:55.867 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\saikr\Downloads\Automation\OpencartV121\master.xml"
+21:57:56.116 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\saikr\Downloads\Automation\OpencartV121\master.xml
+
+21:58:01.090 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Starting  ******
+21:58:01.092 [main] INFO  testCases.TC002_LoginTest - *****  Home Page elements clicked   ******
+21:58:01.917 [main] INFO  testCases.TC002_LoginTest - *****  Login Page details entering   ******
+21:58:02.198 [main] INFO  testCases.TC002_LoginTest - *****  email details entered   ******
+21:58:02.325 [main] INFO  testCases.TC002_LoginTest - *****  password details entered  ******
+21:58:02.462 [main] INFO  testCases.TC002_LoginTest - *****  MyAccount Page Started   ******
+21:58:02.966 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Finished   ******
+21:58:22.162 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\saikr\Downloads\Automation\OpencartV121\master.xml"
+21:58:22.585 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\saikr\Downloads\Automation\OpencartV121\master.xml
+
+21:58:27.453 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Starting  ******
+21:58:27.453 [main] INFO  testCases.TC002_LoginTest - *****  Home Page elements clicked   ******
+21:58:28.392 [main] INFO  testCases.TC002_LoginTest - *****  Login Page details entering   ******
+21:58:28.617 [main] INFO  testCases.TC002_LoginTest - *****  email details entered   ******
+21:58:28.759 [main] INFO  testCases.TC002_LoginTest - *****  password details entered  ******
+21:58:28.894 [main] INFO  testCases.TC002_LoginTest - *****  MyAccount Page Started   ******
+21:58:29.543 [main] INFO  testCases.TC002_LoginTest - *****  Login Page Finished   ******
+22:06:01.000 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\saikr\Downloads\Automation\OpencartV121\crossbrowser.xml"
+22:06:01.385 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\saikr\Downloads\Automation\OpencartV121\crossbrowser.xml
+
+22:06:11.904 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+22:06:11.961 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+22:06:14.182 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+22:06:14.483 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+22:06:14.483 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+22:06:14.813 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+22:06:17.132 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Started  ####
+22:06:17.133 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - My Account link is clicked
+22:06:17.242 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+22:06:17.645 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Register link is clicked
+22:06:18.241 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+22:06:18.441 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+22:06:18.478 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+22:06:19.398 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Form details are filling
+22:06:20.071 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+22:06:20.102 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked
+22:06:20.652 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+22:06:20.658 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+22:06:20.893 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Form details are completed
+22:06:20.941 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - privacy box clicked

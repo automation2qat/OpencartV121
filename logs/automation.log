@@ -1,0 +1,4 @@
+22:06:21.375 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+22:06:21.389 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
+22:06:22.158 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - validating confirmation message
+22:06:22.158 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - #####  Account Registration Finished  ####
